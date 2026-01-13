@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">M1 Prepaid v3</string>
+
+    <!-- TWA Configuration -->
+    <string name="launchUrl">https://prepaidreg.m1.com.sg/</string>
+    <string name="fallbackType">customtabs</string>
+
+    <!-- Asset statements for TWA verification bypass (debug) -->
+    <string name="assetStatements">
+        [{
+            \"relation\": [\"delegate_permission/common.handle_all_urls\"],
+            \"target\": {
+                \"namespace\": \"web\",
+                \"site\": \"https://prepaidreg.m1.com.sg\"}
+        }]
+    </string>
+
+    <!-- Colors for status bar and navigation bar -->
+    <color name="colorPrimary">#F36951</color>
+    <color name="colorPrimaryDark">#F36951</color>
+    <color name="navigationColor">#F36951</color>
+    <color name="navigationDividerColor">#F36951</color>
+    <color name="backgroundColor">#FFFFFF</color>
+</resources>
